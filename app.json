@@ -24,6 +24,29 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        { "cameraPermission": "Minta izin kamera untuk ambil foto postingan." }
+      ],
+      [
+        "expo-image-picker",
+        { "photosPermission": "Minta izin galeri untuk memilih foto postingan." }
+      ],
+      [
+        "expo-location",
+        { "locationAlwaysAndWhenInUsePermission": "Minta izin GPS untuk lokasi postingan." }
+      ],
+      [
+        "expo-contacts",
+        { "contactsPermission": "Minta izin kontak untuk fitur cari teman." }
+      ],
+      [
+        "expo-media-library",
+        { "photosPermission": "Minta izin galeri untuk menyimpan foto hasil jepretan." }
+      ]
+    ]
+    
   }
 }
